@@ -234,35 +234,48 @@ h1 {
   color: #fff;
 }
 .btn-myntra:hover { background: #1a1615; }
+.store-group {
+  width: 100%;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(31, 27, 24, 0.06);
+}
+.store-cta-label {
+  width: 100%;
+  padding: 10px 14px;
+  background: var(--surface-alt);
+  border-bottom: 1.5px solid var(--border);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  text-align: center;
+}
 .store-btns {
   display: flex;
   flex-direction: row;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
-  gap: 12px;
   width: 100%;
 }
 .store-icon-btn {
   flex: 1;
-  height: 54px;
-  border-radius: 14px;
+  height: 52px;
   background: #ffffff;
-  border: 1.5px solid var(--border);
-  box-shadow: 0 4px 12px rgba(31, 27, 24, 0.06);
+  border: none;
+  border-right: 1px solid var(--border);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+  transition: background 0.14s ease;
 }
-.store-icon-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 22px rgba(31, 27, 24, 0.12);
-}
-.store-icon-btn.ico-amazon:hover { border-color: #ff9900; }
-.store-icon-btn.ico-meesho:hover { border-color: #9f2089; }
-.store-icon-btn.ico-myntra:hover { border-color: #ff3f6c; }
-.store-icon-btn svg { display: block; }
+.store-icon-btn:last-child { border-right: none; }
+.store-icon-btn:hover { background: #faf7f2; }
+.store-icon-btn svg { display: block; transition: transform 0.14s ease; }
+.store-icon-btn:hover svg { transform: scale(1.1); }
 .btn-inline { width: auto; }
 .code-pill {
   display: inline-flex;
