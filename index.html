@@ -23,11 +23,22 @@
     <section class="hero">
       <span class="eyebrow">Curated Guides</span>
       <h1>Practical everyday finds worth the space in your home.</h1>
-      <p class="lead">Curated home, kitchen, bedroom &amp; desk finds — practical upgrades without the clutter. Every guide links cleanly to real Amazon India product searches or disclosed affiliate links — no fake discounts, no clutter.</p>
+      <p class="lead">Curated home, kitchen, bedroom &amp; desk finds — practical upgrades without the clutter. Enter any <strong>Pin number (e.g. #101)</strong> or product name below to jump straight to live <strong>4★ &amp; Up</strong> Amazon.in results.</p>
       <div class="meta-row">
+        <span class="meta-chip">18 Numbered Finds</span>
         <span class="meta-chip">3 Published Guides</span>
-        <span class="meta-chip">Mobile-First &amp; Fast Loading</span>
+        <span class="meta-chip">4★+ &amp; Lowest-Price Sort</span>
       </div>
+    </section>
+
+    <section class="search-box-wrap" aria-label="Search products by number or name">
+      <label class="search-label" for="global-search">Search any Pin find by number (#101) or name</label>
+      <div class="search-row">
+        <input id="global-search" class="search-input" type="search" placeholder="Try 101, 102, 103, lamp, hamper, laptop stand, cable…" autocomplete="off">
+        <button type="button" class="search-clear" id="global-search-clear">Clear</button>
+      </div>
+      <div class="search-status" id="global-search-status">Type a product number or keyword to instantly find it across all 18 picks.</div>
+      <div class="search-results" id="global-search-results"></div>
     </section>
 
     <section class="grid" aria-label="Latest product guides">
@@ -35,7 +46,7 @@
             <article class="guide-card">
               <div>
                 <img class="guide-thumb" src="images/6-smart-home-utility-finds-faster-reset.jpg" alt="Foldable Divided Laundry Hamper">
-                <span class="eyebrow">Home Cleaning &amp; Utility</span>
+                <span class="eyebrow">Home Cleaning &amp; Utility · Find #101</span>
                 <h2>6 Smart Home Utility Finds for a Faster Weekly Reset</h2>
                 <p>Quick-grab utility tools make 10-minute daily tidying realistic.</p>
               </div>
@@ -47,7 +58,7 @@
             <article class="guide-card">
               <div>
                 <img class="guide-thumb" src="images/smart-small-bedroom-upgrades-calm-organized.jpg" alt="Warm Dimmable Bedside Table Lamp">
-                <span class="eyebrow">Small Bedroom Upgrades</span>
+                <span class="eyebrow">Small Bedroom Upgrades · Find #102</span>
                 <h2>Smart Small-Bedroom Upgrades That Look Thoughtful &amp; Calm</h2>
                 <p>Layered warm light and tucked-away storage create a calmer, hotel-inspired layout.</p>
               </div>
@@ -59,7 +70,7 @@
             <article class="guide-card">
               <div>
                 <img class="guide-thumb" src="images/7-desk-setup-gadgets-worth-buying-wfh.jpg" alt="Adjustable Aluminum Laptop Stand">
-                <span class="eyebrow">Desk Setup &amp; WFH</span>
+                <span class="eyebrow">Desk Setup &amp; WFH · Find #103</span>
                 <h2>7 Desk Setup Gadgets Worth Buying for a Cleaner WFH Space</h2>
                 <p>Ergonomic elevation and smart cable control turn even a tiny table into a clean workstation.</p>
               </div>
@@ -77,5 +88,70 @@
       <p>&copy; 2026 The Everyday Edit (@theeverydayeditfinds). Free static storefront ready for GitHub Pages. · <a href="privacy.html">Privacy Policy</a></p>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var CATALOG = [{"code": "101", "name": "Foldable Divided Laundry Hamper", "desc": "Separates lights, darks, or gym wear before laundry day even starts.", "niche": "Home Cleaning & Utility", "guideUrl": "posts/6-smart-home-utility-finds-faster-reset.html?q=101#find-101", "amazonUrl": "https://www.amazon.in/s?k=foldable+divided+laundry+hamper+basket+lid+handles&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=foldable+divided+laundry+hamper+basket+lid+handles&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "104", "name": "Microfiber Extendable Duster", "desc": "Reaches ceiling fans, AC tops, and wardrobe ledges without balancing on chairs.", "niche": "Home Cleaning & Utility", "guideUrl": "posts/6-smart-home-utility-finds-faster-reset.html?q=104#find-104", "amazonUrl": "https://www.amazon.in/s?k=extendable+microfiber+ceiling+fan+duster+washable+pole&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=extendable+microfiber+ceiling+fan+duster+washable+pole&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "105", "name": "Fabric Lint & Fuzz Remover", "desc": "Refreshes pilled knitwear, blankets, and sofa cushions in minutes.", "niche": "Home Cleaning & Utility", "guideUrl": "posts/6-smart-home-utility-finds-faster-reset.html?q=105#find-105", "amazonUrl": "https://www.amazon.in/s?k=electric+fabric+shaver+lint+remover+sweaters+sofa+rechargeable&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=electric+fabric+shaver+lint+remover+sweaters+sofa+rechargeable&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "106", "name": "Over-the-Door Storage Hook Rack", "desc": "Creates instant hanging space for totes, aprons, or jackets without drilling.", "niche": "Home Cleaning & Utility", "guideUrl": "posts/6-smart-home-utility-finds-faster-reset.html?q=106#find-106", "amazonUrl": "https://www.amazon.in/s?k=over+the+door+hook+rack+heavy+duty+metal+no+drill&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=over+the+door+hook+rack+heavy+duty+metal+no+drill&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "107", "name": "Flat Mop with Washable Microfiber Pads", "desc": "Handles quick kitchen spills and under-sofa dust without hauling a heavy bucket.", "niche": "Home Cleaning & Utility", "guideUrl": "posts/6-smart-home-utility-finds-faster-reset.html?q=107#find-107", "amazonUrl": "https://www.amazon.in/s?k=flat+spray+floor+mop+washable+microfiber+pads+360+swivel&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=flat+spray+floor+mop+washable+microfiber+pads+360+swivel&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "108", "name": "Clear Stackable Closet Shelf Dividers", "desc": "Stops tall stacks of T-shirts and towels from toppling over every morning.", "niche": "Home Cleaning & Utility", "guideUrl": "posts/6-smart-home-utility-finds-faster-reset.html?q=108#find-108", "amazonUrl": "https://www.amazon.in/s?k=wardrobe+shelf+dividers+acrylic+stackable+clothes+organizer&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=wardrobe+shelf+dividers+acrylic+stackable+clothes+organizer&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "102", "name": "Warm Dimmable Bedside Table Lamp", "desc": "Replaces glaring ceiling tube lights with soft evening light that relaxes the room.", "niche": "Small Bedroom Upgrades", "guideUrl": "posts/smart-small-bedroom-upgrades-calm-organized.html?q=102#find-102", "amazonUrl": "https://www.amazon.in/s?k=warm+light+dimmable+bedside+table+lamp+minimalist+linen+shade&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=warm+light+dimmable+bedside+table+lamp+minimalist+linen+shade&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "109", "name": "Under-Bed Zippered Storage Bags", "desc": "Moves off-season blankets and extra sheets out of sight without buying bulky wardrobes.", "niche": "Small Bedroom Upgrades", "guideUrl": "posts/smart-small-bedroom-upgrades-calm-organized.html?q=109#find-109", "amazonUrl": "https://www.amazon.in/s?k=under+bed+storage+bags+foldable+clear+window+zippered&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=under+bed+storage+bags+foldable+clear+window+zippered&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "110", "name": "Wall-Mounted Floating Bedside Shelf", "desc": "Holds glasses, phone, and book when there is no floor space for a nightstand.", "niche": "Small Bedroom Upgrades", "guideUrl": "posts/smart-small-bedroom-upgrades-calm-organized.html?q=110#find-110", "amazonUrl": "https://www.amazon.in/s?k=floating+wall+shelf+bedside+minimalist+wood+small+bedroom&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=floating+wall+shelf+bedside+minimalist+wood+small+bedroom&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "111", "name": "Breathable Cotton Fitted Sheet Set", "desc": "Neutral solid bedding stays smooth and cuts visual noise in smaller rooms.", "niche": "Small Bedroom Upgrades", "guideUrl": "posts/smart-small-bedroom-upgrades-calm-organized.html?q=111#find-111", "amazonUrl": "https://www.amazon.in/s?k=pure+cotton+breathable+fitted+bedsheet+neutral+solid+color&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=pure+cotton+breathable+fitted+bedsheet+neutral+solid+color&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "112", "name": "Compact Bedside Cable Clip & Tray", "desc": "Stops phone chargers from slipping behind the bed and corrals rings or earbuds.", "niche": "Small Bedroom Upgrades", "guideUrl": "posts/smart-small-bedroom-upgrades-calm-organized.html?q=112#find-112", "amazonUrl": "https://www.amazon.in/s?k=bedside+nightstand+valet+tray+silicone+cable+organizer+clip&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=bedside+nightstand+valet+tray+silicone+cable+organizer+clip&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "103", "name": "Adjustable Aluminum Laptop Stand", "desc": "Raises your screen closer to eye level while improving airflow underneath.", "niche": "Desk Setup & WFH", "guideUrl": "posts/7-desk-setup-gadgets-worth-buying-wfh.html?q=103#find-103", "amazonUrl": "https://www.amazon.in/s?k=adjustable+aluminum+laptop+stand+ergonomic+ventilated+desk&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=adjustable+aluminum+laptop+stand+ergonomic+ventilated+desk&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "113", "name": "Monitor Light Bar (Screen-Mounted Lamp)", "desc": "Lights your keyboard and notebook without taking up desk space or adding screen glare.", "niche": "Desk Setup & WFH", "guideUrl": "posts/7-desk-setup-gadgets-worth-buying-wfh.html?q=113#find-113", "amazonUrl": "https://www.amazon.in/s?k=monitor+light+bar+asymmetric+desk+lamp+USB+dimmable&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=monitor+light+bar+asymmetric+desk+lamp+USB+dimmable&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "114", "name": "Under-Desk Cable Management Tray", "desc": "Hides power strips and charger bricks off the floor for a much cleaner silhouette.", "niche": "Desk Setup & WFH", "guideUrl": "posts/7-desk-setup-gadgets-worth-buying-wfh.html?q=114#find-114", "amazonUrl": "https://www.amazon.in/s?k=under+desk+cable+management+tray+clamp+on+no+drill&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=under+desk+cable+management+tray+clamp+on+no+drill&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "115", "name": "Extended Felt or PU Leather Desk Mat", "desc": "Defines your workspace, cushions wrists, and keeps mouse tracking smooth.", "niche": "Desk Setup & WFH", "guideUrl": "posts/7-desk-setup-gadgets-worth-buying-wfh.html?q=115#find-115", "amazonUrl": "https://www.amazon.in/s?k=extended+desk+mat+felt+wool+minimal+waterproof+keyboard+pad&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=extended+desk+mat+felt+wool+minimal+waterproof+keyboard+pad&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "116", "name": "Multi-Port USB-C Hub Adapter", "desc": "Connects monitor, flash drives, and peripherals through a single laptop port.", "niche": "Desk Setup & WFH", "guideUrl": "posts/7-desk-setup-gadgets-worth-buying-wfh.html?q=116#find-116", "amazonUrl": "https://www.amazon.in/s?k=USB+C+hub+multiport+adapter+HDMI+USB+3.0+aluminum&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=USB+C+hub+multiport+adapter+HDMI+USB+3.0+aluminum&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "117", "name": "Clip-On Under-Desk Headphone Hook", "desc": "Frees up valuable tabletop real estate while keeping headsets easy to grab.", "niche": "Desk Setup & WFH", "guideUrl": "posts/7-desk-setup-gadgets-worth-buying-wfh.html?q=117#find-117", "amazonUrl": "https://www.amazon.in/s?k=under+desk+headphone+hanger+hook+clamp+rotating&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=under+desk+headphone+hanger+hook+clamp+rotating&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}, {"code": "118", "name": "Compact Ceramic Mug Warmer or Insulated Tumbler", "desc": "Keeps tea or coffee warm through back-to-back calls and helps prevent keyboard spills.", "niche": "Desk Setup & WFH", "guideUrl": "posts/7-desk-setup-gadgets-worth-buying-wfh.html?q=118#find-118", "amazonUrl": "https://www.amazon.in/s?k=insulated+stainless+steel+desk+coffee+mug+lid+spill+proof&rh=p_72%3A1318703031&s=review-rank&tag=everydayed06f-21", "lowUrl": "https://www.amazon.in/s?k=insulated+stainless+steel+desk+coffee+mug+lid+spill+proof&rh=p_72%3A1318703031&s=price-asc-rank&tag=everydayed06f-21", "rel": "nofollow sponsored noopener noreferrer"}];
+      var input = document.getElementById('global-search');
+      var clearBtn = document.getElementById('global-search-clear');
+      var status = document.getElementById('global-search-status');
+      var results = document.getElementById('global-search-results');
+
+      function esc(s) {
+        return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+
+      function render() {
+        var raw = (input.value || '').trim();
+        var q = raw.toLowerCase().replace(/^#/, '');
+        if (!q) {
+          results.innerHTML = '';
+          status.textContent = 'Type a product number or keyword to instantly find it across all ' + CATALOG.length + ' picks.';
+          return;
+        }
+        var hits = CATALOG.filter(function (item) {
+          return item.code.toLowerCase() === q ||
+            item.code.toLowerCase().indexOf(q) !== -1 ||
+            item.name.toLowerCase().indexOf(q) !== -1 ||
+            item.desc.toLowerCase().indexOf(q) !== -1 ||
+            item.niche.toLowerCase().indexOf(q) !== -1;
+        });
+        hits.sort(function (a, b) {
+          return (b.code.toLowerCase() === q ? 1 : 0) - (a.code.toLowerCase() === q ? 1 : 0);
+        });
+        if (!hits.length) {
+          results.innerHTML = '';
+          status.textContent = 'No products matched "' + raw + '". Try a number like 101, 102, 103 or a keyword like lamp.';
+          return;
+        }
+        status.textContent = 'Found ' + hits.length + ' matching product' + (hits.length === 1 ? '' : 's') + ' for "' + raw + '":';
+        results.innerHTML = hits.map(function (item) {
+          var lowBtn = item.lowUrl
+            ? '<a class="btn btn-sm btn-outline" href="' + esc(item.lowUrl) + '" target="_blank" rel="' + esc(item.rel) + '">Cheapest 4★+ →</a>'
+            : '';
+          return '<div class="search-hit">' +
+            '<div class="search-hit-head">' +
+              '<span class="code-pill">#' + esc(item.code) + '</span>' +
+              '<span class="search-hit-title">' + esc(item.name) + '</span>' +
+            '</div>' +
+            '<div class="search-hit-meta">' + esc(item.niche) + ' — ' + esc(item.desc) + '</div>' +
+            '<div class="prod-actions">' +
+              '<a class="btn btn-sm" href="' + esc(item.amazonUrl) + '" target="_blank" rel="' + esc(item.rel) + '">Top-Rated on Amazon →</a>' +
+              lowBtn +
+              '<a class="btn btn-sm btn-secondary" href="' + esc(item.guideUrl) + '">Open Guide</a>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      input.addEventListener('input', render);
+      clearBtn.addEventListener('click', function () { input.value = ''; render(); input.focus(); });
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('q')) {
+        input.value = params.get('q');
+        render();
+      }
+    })();
+  </script>
 </body>
 </html>
